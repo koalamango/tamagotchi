@@ -1,5 +1,7 @@
 # Tamagotchi plant pet
 
+![A black pixel-art cat swaying happily with floating hearts](images/happy.gif)
+
 A pixel-art cat that lives on a small screen and shows how a plant is feeling. It is written in MicroPython for the Waveshare ESP32-S3-LCD-1.69.
 
 **Status:** the cat and its animations work on the screen, using made-up readings. The soil sensor is not connected yet.
@@ -78,6 +80,7 @@ The first command runs the tests. The second draws every animation as a GIF in `
 | `python/device/animations.py` | The steps and timing of each animation |
 | `python/tests/` | Tests, with a pretend screen |
 | `python/tools/` | The preview maker |
+| `images/` | Pictures used in this README |
 
 ## Troubleshooting
 
